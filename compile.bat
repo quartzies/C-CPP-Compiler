@@ -1,0 +1,2 @@
+@echo off
+gcc compiler_gui.c -o compiler_gui.exe -ffunction-sections -fdata-sections -Wl,--gc-sections -Os -mwindows -lgdi32 -lgdiplus -lmsimg32 -lcomdlg32 -lcomctl32 -lshell32 -luxtheme -ldwmapi -lwinmm -lole32 && strip --strip-all compiler_gui.exe
